@@ -1,0 +1,38 @@
+# --- DEPENDENCIES ---
+# On ne suit jamais node_modules car c'est trop lourd (on fait npm install pour les recréer)
+node_modules/
+.pnp
+.pnp.js
+
+# --- ENVIRONNEMENT (SÉCURITÉ) ---
+# TRÈS IMPORTANT : On ne veut surtout pas que ton .env (avec tes accès SQL) soit sur GitHub
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- BUILD & OUTPUT ---
+# Les fichiers générés lors de la compilation
+dist/
+build/
+.next/
+out/
+
+# --- LOGS ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# --- OS & IDE ---
+# Fichiers spécifiques à Windows ou aux éditeurs de code
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
